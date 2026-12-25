@@ -20,6 +20,7 @@
 - Verdict: **fail** - no loss decrease
 - test accuracy (binary): **0.7196** (reference: 0.7272)
 - Training loss, first 10 % -> last 10 % of steps: 1.15852 -> 1.13108
+- Re-check with 10x training steps: **fail** - test accuracy (binary) = 0.5073 (reference 0.7272)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
